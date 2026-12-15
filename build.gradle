@@ -20,7 +20,7 @@ springBoot {
 }
 
 ext {
-    springDocVersion = '3.2.1'
+    springDocVersion = '3.3.0'
     spockVersion = '2.5-groovy-5.0'
 }
 
